@@ -170,10 +170,4 @@ class Pokemon:
 - [Documentation FastAPI](https://fastapi.tiangolo.com/)
 - [Documentation Uvicorn](https://www.uvicorn.org/)
 
-## Licence
 
-Ce projet est fourni à titre d'exemple éducatif.
-
----
-
-**Créé pour apprendre FastAPI**
